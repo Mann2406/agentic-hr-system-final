@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+agentic_hr_system_venv/
+
+# Environment variables
+.env
+
+# Keys & secrets
+*.pem
+
+# OS files
+.DS_Store
